@@ -25,7 +25,7 @@ När en superklass klass beskriver ett beteende (metod) som på en grundläggand
     {
         public virtual string Talk()
         {
-            return "";
+            return "The animal makes a noise.";
         }
     }
 
@@ -35,7 +35,7 @@ I exemplet ovan skapar vi superklassen Animal med metoden Talk.
     {
         public override string Talk()
         {
-            return "The dog barks";
+            return "Bark bark!";
         }
     }
 
@@ -45,6 +45,9 @@ I och med att metoden Talk har skapats med nyckelordet virtual i superklassen An
     {
         public override string Talk()
         {
-            return "The dog barks";
+            string baseSound = base.Talk();
+            return String.Format("{0} {1}", baseSound, "Bark bark!");
         }
     }
+
+I detta exempel kallar subklassen på Talk() i sin superklass med base.Talk(). Animal.Talk() ger en generell string som man kan använda i alla subklasser, sedan lägger Dog på en egen string som är unik för just Dog.
