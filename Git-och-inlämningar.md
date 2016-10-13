@@ -7,6 +7,11 @@ För att göra allt så lätt som möjligt rekomenderar jag att man skapar sitt 
 * git commit -m "commit message"
 * git push origin master
 
+### Git clone
+Kommandot "git clone" kan användas för att klona ett repository. Till exempel: "git clone https://github.com/JohnFChas/OOP.git". Detta kommer att göra en lokal kopia av mitt OOP repository.
+
+Vill man uppdatera sin lokala version av ett repository när nya saker har lagts upp kan man köra "git pull origin master".
+
 ### Git status
 Kommandot "git status" är bra att komma ihåg när man vill se vad som ska göras härnäst:
 * Röda filer/mappar: ändrade filer behöver läggas till i staging arean
