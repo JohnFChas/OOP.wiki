@@ -1,6 +1,8 @@
 # Introduktion
 Här kommer jag samla sånt som har med Git, GitHub och inlämning av labbar och projekt att göra.
 
+Alla era labbar ska ligga i ett repository namngett enligt följande mönster: FörnamnEfternamn-Labbar. Till exempel: JohnFristedt-Labbar. (Går även bra att skriva Laborationer eller dyligt, huvudsaken är att namnet är med).
+
 ### Inlämningar
 För att göra allt så lätt som möjligt rekomenderar jag att man skapar sitt projekt i sin inlämnings-mapp (som vi skapade idag). När man vill ladda upp projektfiler till GitHub kör man:
 * git add .
