@@ -18,3 +18,7 @@ I detta exempel skapar vi interfacet ISpeakable som berättar att det ska finnas
     {
 
 Klassen Person implementerar ISpeakable genom att skriva ett kolon följt av de interface som ska implementeras i klassen. I och med detta har klassen "skrivit under" interfacets kontrakt och måste därmed inkludera metoden Speak som finns i ISpeakable.
+
+Vidare läsning:
+https://www.tutorialspoint.com/csharp/csharp_interfaces.htm
+http://csharp-station.com/Tutorial/CSharp/Lesson13
