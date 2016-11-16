@@ -6,12 +6,13 @@ Events inom programmering representerar händelser som genereras av användaren 
 
     public void Start()
     {
-        // Add event handlers to the event MyEvent, these are of the type MyDelegate and the delegates reference the 
-        // methods MyMethod1 and MyMethod2.
+        // Add event handlers to the event MyEvent, these are of the type MyDelegate and the 
+        // delegates reference the methods MyMethod1 and MyMethod2.
         MyEvent += new MyDelegate(MyMethod1);
         MyEvent += new MyDelegate(MyMethod2);
         
-        // Invoke executes all the event handler methods in the order they were added to the event
+        // Invoke executes all the event handler methods in the order 
+        // they were added to the event.
         MyEvent.Invoke();
     }
 
