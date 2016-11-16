@@ -31,6 +31,8 @@ För att höja ett event behöver vi göra följande saker:
 4. Lägg till event handlers i eventet genom att använda "+="-operatorn
 5. När det är dags att höja eventet kallar vi metoden Invoke()
 
+Eventet i sig ansvarar inte för att bestämma när det ska höjas, det ansvaret ligger hos programmet som eventet tillhör.
+
 ## Event handlers
 Event handlers är metoder som lagts till i ett event som delegater. När ett event höjs med Invoke() kommer alla eventets event handlers att köras i den ordning de lades till i eventet.
 
