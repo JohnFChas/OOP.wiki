@@ -35,6 +35,39 @@ Metoden som delegaten ska referera till skapar vi som vanligt, för att delegate
     }
 Det sista steget är att instansiera delegaten, med åren har vi fått några olika sätt att göra detta men alla fungerar fortfarande och vilket sätt man väljer är mest upp till en själv. När vi väl har instansierat delegaten kan vi anropa dess metod precis som vilken metod som helst. Vi kan även skicka variabeln till andra metoder och klasser för att kalla metoden därifrån.
 
+##### Action och Func
+Det finns även två klasser som heter Action och Func som vi kan använda för att skapa delegater. Dessa kräver inte att vi deklarerar några egna delegater utan kan instansieras direkt:
+    Action myAction = () =>
+    {
+        Console.WriteLine("Hello from my action!");
+    };
+
+    myAction();
+I ovanstående exempel instansieras en Action utan några parametrar med en anonym metod. När vi kallar på myAction() kommer metoden att köras och meddelandet skrivs ut i konsollen. 
+
+    Action<int> myAction = (n) =>
+    {
+        Console.WriteLine("n squared: {0}", n * n);
+    };
+
+    myAction(3);
+En Action kan referera en metod med hur många parametrar som helst, typen för dessa parametrar definieras genom att använda <T>, i det här fallet använder vi <int> för att ta emot en variabel av typen int. I exemplet får parametern namnet "n". När vi anropar metoden i vår  Action skickar vi med ett värde på parametern precis som vanligt när vi anropar metoder. En action måste däremot alltid ha returtypen void och kan alltså inte ha något return-statement.
+
+    Func<int> myFunc = () =>
+    {
+        return 1;
+    };
+
+    int result = myFunc(); // result is assigned the value 1
+Func är en klass som liknar Action men som alltid måste referera en metod med ett return-statement. Precis som med Action kan vi ha hur många parametrar som helst och vi berättar vilka typer av parametrar metoden får ha på samma sätt men med ett tillägg: <T, TResult>. Den sista typen brättar för programmet vilken returtyp metoden ska ha, skriver vi till exempel <int, string> kommer metoden ha en input-parameter av typen int och returtypen string. I exemplet ovan har myFunc inga parametrar men returtypen int.
+
+    Func<int, int, string> myFunc = (n1, n2) =>
+    {
+        return (n1 + n2).ToString();
+    };
+
+    string result = myFunc(10, 5); // result is assigned the value "15" (as a string)
+
 Vidare läsning:<br>
 https://www.tutorialspoint.com/csharp/csharp_delegates.htm <br>
 http://csharp-station.com/Tutorial/CSharp/Lesson14
