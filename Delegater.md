@@ -68,6 +68,8 @@ Func är en klass som liknar Action men som alltid måste referera en metod med 
 
     string result = myFunc(10, 5); // result is assigned the value "15" (as a string)
 
-Vidare läsning:<br>
-https://www.tutorialspoint.com/csharp/csharp_delegates.htm <br>
-http://csharp-station.com/Tutorial/CSharp/Lesson14
+Vidare läsning:  
+https://www.tutorialspoint.com/csharp/csharp_delegates.htm  
+http://csharp-station.com/Tutorial/CSharp/Lesson14  
+https://msdn.microsoft.com/en-us/library/018hxwa8(v=vs.110).aspx  
+https://msdn.microsoft.com/en-us/library/bb549151(v=vs.110).aspx
